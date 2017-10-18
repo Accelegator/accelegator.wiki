@@ -17,5 +17,11 @@ If you would like to branch off of an issue, simply name the branch `i-<issue nu
 # Definition of done
 Code that is done and ready to request to be merged into master via a pull request must be tested and make appropriate use of logging. That is, functions should be accompanied by test cases when possible and logging should by including the following code in each file:
 ``` 
-TO DO
+import logging
+
+...
+
+logging.info("General (non-technical) comment about how the program is running. Used for normal behavior.")
+logging.debug("More technical comment about how the program is running. May describe inputs and outputs of specific functions. Used for normal behavior")
+logging.error("Comment about what went wrong in the program. Could be used within a catch block or conditional that checks for erroneous activity. Used for abnormal/deleterious behavior.")
 ```
