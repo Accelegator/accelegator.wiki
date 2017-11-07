@@ -25,9 +25,9 @@ If you would like to branch off of an issue, simply name the branch `i-<issue nu
 
 # Definition of done
 
-Code that is done and ready to request to be merged into master via a pull request must be tested and make appropriate use of logging. 
+Code that is done and ready to request to be merged into master via a pull request must be unit tested and make appropriate use of logging. 
 
-## Testing
+## Unit Testing
 
 For each program file, create its corresponding test file within the `/tests` directory. The test file should be named `test_<file>_<name>.py`. Ex. If the test file is for the program file `parse_arguments.py`, it should be named `test_parse_arguments.py`. 
 
